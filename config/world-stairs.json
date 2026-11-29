@@ -1,0 +1,1 @@
+{"interstitial": {"enabled": true, "minRuns": 8, "everyRuns": 3, "minGapSec": 150, "maxPerDay": 10, "afterRewardSec": 90, "minWorld": 1, "minStage": 6}}
